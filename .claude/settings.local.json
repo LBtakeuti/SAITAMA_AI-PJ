@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/keitakeuchi/Library/**)",
+      "Read(//Users/keitakeuchi/.config/**)",
+      "Bash(npx:*)",
+      "Bash(npm install:*)",
+      "Bash(npm search:*)",
+      "WebSearch",
+      "Bash(git clone:*)",
+      "Read(//Users/keitakeuchi/serena/**)",
+      "Bash(pip install:*)",
+      "Bash(uv venv:*)",
+      "Bash(source:*)",
+      "Bash(uv pip install:*)",
+      "Bash(uv run:*)",
+      "Read(//Users/keitakeuchi/**)",
+      "Bash(claude mcp:*)",
+      "Bash(kill:*)",
+      "Bash(uvx:*)",
+      "Bash(lsof:*)",
+      "Read(//private/var/folders/**)",
+      "mcp__serena__find_file",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
